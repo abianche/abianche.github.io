@@ -260,16 +260,11 @@ header, main, footer { position: relative; z-index: 1; }
 .step h3 { font-size: 28px; font-weight: 500; letter-spacing: -.02em; margin: 18px 0 10px; }
 .step p { margin: 0; color: var(--ink-2); font-size: 15.5px; }
 
-.spec { grid-column: 1 / -1; margin: clamp(30px, 4vw, 50px) 0 0; border-top: 1px solid var(--ink); }
-.spec > div { display: grid; grid-template-columns: 200px 1fr; gap: 20px; padding-block: 16px; border-bottom: 1px solid var(--rule); }
-.spec dt { color: var(--mute); padding-top: 4px; }
-.spec dd { margin: 0; font-size: 18px; letter-spacing: -.01em; }
 
 @media (max-width: 860px) {
   .about .lead { grid-column: 1 / -1; }
   .steps { grid-template-columns: 1fr; }
   .step, .step + .step { padding: 24px 0 30px; border-right: 0; border-bottom: 1px solid var(--rule); }
-  .spec > div { grid-template-columns: 1fr; gap: 4px; }
 }
 
 /* ---------- contact ---------- */
