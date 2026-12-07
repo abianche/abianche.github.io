@@ -6,7 +6,7 @@
    * Order: ?lang=xx > saved choice > device language > English. */
   const IT = {
     'meta.title': 'Alessio Bianchetti — Senior Software Engineer',
-    'meta.description': 'Alessio Bianchetti, senior software engineer. TypeScript, Dart e Java, dall’idea al codice in produzione.',
+    'meta.description': 'Alessio Bianchetti, senior software engineer. TypeScript e Dart, dall’idea al codice in produzione.',
     'logo.label': 'Alessio Bianchetti, pagina iniziale',
     'nav.label': 'Sezioni',
     'lang.label': 'Lingua',
