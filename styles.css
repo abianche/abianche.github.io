@@ -131,9 +131,12 @@ header, main, footer { position: relative; z-index: 1; }
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
   color: var(--ink-2); margin-bottom: clamp(16px, 2vw, 28px);
 }
+.hero-name { display: flex; align-items: flex-end; justify-content: space-between; gap: clamp(12px, 2.5vw, 40px); }
+.hero-name .portrait { flex: none; width: clamp(96px, 17vw, 250px); }
+.hero-name .portrait figcaption { display: none; }
 .wordmark {
-  margin: 0; font-weight: 700; text-transform: uppercase; user-select: none;
-  font-size: clamp(40px, 14.6vw, 208px); line-height: .84; letter-spacing: -.03em;
+  min-width: 0; margin: 0; font-weight: 700; text-transform: uppercase; user-select: none;
+  font-size: clamp(34px, 10vw, 142px); line-height: .84; letter-spacing: -.03em;
 }
 .wordmark .line { display: flex; justify-content: flex-start; }
 .wordmark .line + .line { margin-top: .04em; }
@@ -144,14 +147,13 @@ header, main, footer { position: relative; z-index: 1; }
   display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px;
   border-top: 1px solid var(--ink); margin-top: clamp(18px, 2.5vw, 34px); padding-top: 22px;
 }
-.hero-foot .portrait { grid-column: 1 / span 3; }
 .hero-foot .statement {
-  grid-column: 4 / span 5; margin: 0;
+  grid-column: 1 / span 7; margin: 0;
   font-size: clamp(24px, 3vw, 40px); line-height: 1.12; letter-spacing: -.02em; font-weight: 400;
 }
 .hero-foot .statement b { font-weight: 600; background: linear-gradient(transparent 62%, rgba(61, 43, 255, .22) 62%); }
 .hero-foot .side {
-  grid-column: 10 / span 3; color: var(--ink-2); font-size: 15px;
+  grid-column: 9 / span 4; color: var(--ink-2); font-size: 15px;
   display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
 }
 .cta {
@@ -166,14 +168,10 @@ header, main, footer { position: relative; z-index: 1; }
 .quick dt { color: var(--mute); padding-top: 2px; }
 .quick dd { margin: 0; color: var(--ink); text-align: right; }
 @media (max-width: 1080px) {
-  .hero-foot .portrait { grid-column: 1 / span 4; }
-  .hero-foot .statement { grid-column: 5 / -1; }
-  .hero-foot .side { grid-column: 5 / -1; }
+  .hero-foot .statement { grid-column: 1 / -1; }
+  .hero-foot .side { grid-column: 1 / -1; }
 }
-@media (max-width: 640px) {
-  .hero-foot .portrait { grid-column: 1 / span 7; max-width: 240px; }
-  .hero-foot .statement, .hero-foot .side { grid-column: 1 / -1; }
-}
+
 
 /* ---------- ticker ---------- */
 .ticker { margin-top: clamp(50px, 7vw, 90px); background: var(--ink); color: var(--bg); overflow: hidden; padding-block: 14px; }
