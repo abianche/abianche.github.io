@@ -15,7 +15,6 @@
     'nav.profile': 'Chi sono',
     'nav.contact': 'Contatti',
     'hero.meta1': 'Senior Software Engineer',
-    'hero.meta3': 'Profilo',
     'hero.statement': 'Ingegnere del software con una vera passione per l’informatica. <b>Sempre a imparare, sempre a costruire.</b>',
     'hero.side': 'Senior Software Developer in BOC Group dal 2015 e fondatore di Althenos. Lavoro da remoto, efficace ovunque.',
     'hero.cta': 'Scarica il CV',
@@ -111,7 +110,6 @@
 
   const year = new Date().getFullYear();
   $('#yr').textContent = year;
-  $('#yr0').textContent = year;
   $('#yrs').textContent = year - 2016; /* full years since October 2015 */
 
   /* ---------- live clock, formatted in the page language ---------- */
