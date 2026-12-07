@@ -41,7 +41,6 @@ try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'da
       Alessio Bianchetti
     </a>
     <nav class="mono" aria-label="Sections" data-i18n-attr="aria-label:nav.label">
-      <a href="#experience" data-i18n="nav.work">Experience</a>
       <a href="#about" data-i18n="nav.profile">About</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
@@ -97,65 +96,37 @@ try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'da
     </div>
   </div>
 
-  <section class="wrap" id="experience">
-    <div class="section-label">
-      <h2><span data-i18n="work.title">Experience</span><sup>(03)</sup></h2>
-      <span class="mono" data-i18n="work.hint">Roles &amp; ventures ↓</span>
-    </div>
-
-    <div class="cols index-head mono" aria-hidden="true">
-      <span data-i18n="col.period">Period</span><span data-i18n="col.name">Where</span><span data-i18n="col.role">Role</span><span data-i18n="col.status">Status</span><span></span>
-    </div>
-
-    <a class="row cols" href="https://www.boc-group.com" target="_blank" rel="noopener">
-      <span class="period mono" data-i18n="p1.period">2015 — Now</span>
-      <span class="name"><em>BOC Group</em></span>
-      <span class="role mono" data-i18n="p1.role">Senior Software Developer</span>
-      <span class="status mono pill" data-i18n="p1.status">Current</span>
-      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-    </a>
-
-    <a class="row cols" href="https://althenos.com" target="_blank" rel="noopener">
-      <span class="period mono" data-i18n="p2.period">Now</span>
-      <span class="name"><em>Althenos</em></span>
-      <span class="role mono" data-i18n="p2.role">Founder · Software studio</span>
-      <span class="status mono pill" data-i18n="p2.status">Building</span>
-      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-    </a>
-
-    <a class="row cols past" href="https://www.crownengine.org" target="_blank" rel="noopener">
-      <span class="period mono">2020 — 2025</span>
-      <span class="name"><em>Crown Engine</em></span>
-      <span class="role mono" data-i18n="p3.role">Founder · Non-profit</span>
-      <span class="status mono pill" data-i18n="p3.status">Archive</span>
-      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-    </a>
-  </section>
-
   <section class="wrap" id="about">
     <div class="section-label">
       <h2 data-i18n="profile.title">About</h2>
-      <span class="mono" data-i18n="profile.hint">Beyond the CV</span>
+      <span class="mono" data-i18n="profile.hint">Roles &amp; background</span>
     </div>
     <div class="about">
-      <p class="lead rise" data-i18n="profile.lead">I've always had a genuine passion for computer science. I like keeping up with new ideas, <span class="acc">trying them out early</span>, and turning them into software that holds up.</p>
+      <div class="intro rise">
+        <p class="lead" data-i18n="profile.lead">I've always had a genuine passion for computer science. I like keeping up with new ideas, <span class="acc">trying them out early</span>, and turning them into software that holds up.</p>
+        <ul class="facts">
+          <li><span class="mono" data-i18n="a.k1">Build</span><span data-i18n="a.t1">Lead developer on core products: from requirements to architecture, code, tests and reviews.</span></li>
+          <li><span class="mono" data-i18n="a.k2">Learn</span><span data-i18n="a.t2">Always building new skills and mentoring others. Lately: AI tooling and MCP.</span></li>
+          <li><span class="mono" data-i18n="a.k3">Balance</span><span data-i18n="a.t3">Combat sports keep me active, focused and balanced.</span></li>
+        </ul>
+      </div>
 
-      <div class="steps">
-        <div class="step rise">
-          <span class="mono" data-i18n="s1.k">01 / Build</span>
-          <h3 data-i18n="s1.h">Lead developer</h3>
-          <p data-i18n="s1.p">Lead on several core products: requirements, specifications, architecture and the code itself. Reviews, tests and performance included.</p>
-        </div>
-        <div class="step rise">
-          <span class="mono" data-i18n="s2.k">02 / Learn</span>
-          <h3 data-i18n="s2.h">Always early</h3>
-          <p data-i18n="s2.p">I enjoy constantly building new skills and mentoring others while I do. Lately that means AI tooling and MCP.</p>
-        </div>
-        <div class="step rise">
-          <span class="mono" data-i18n="s3.k">03 / Balance</span>
-          <h3 data-i18n="s3.h">Off the keyboard</h3>
-          <p data-i18n="s3.p">Combat sports keep me active, focused and balanced: qualities I bring into my professional life as well.</p>
-        </div>
+      <div class="timeline rise">
+        <a class="row" href="https://www.boc-group.com" target="_blank" rel="noopener">
+          <span class="period mono" data-i18n="p1.period">2015 — Now</span>
+          <span class="what"><span class="name"><em>BOC Group</em></span><span class="role mono" data-i18n="p1.role">Senior Software Developer</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="row" href="https://althenos.com" target="_blank" rel="noopener">
+          <span class="period mono" data-i18n="p2.period">Now</span>
+          <span class="what"><span class="name"><em>Althenos</em></span><span class="role mono" data-i18n="p2.role">Founder · Software studio</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="row past" href="https://www.crownengine.org" target="_blank" rel="noopener">
+          <span class="period mono">2020 — 2025</span>
+          <span class="what"><span class="name"><em>Crown Engine</em></span><span class="role mono" data-i18n="p3.role">Founder · Non-profit</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
       </div>
     </div>
   </section>
