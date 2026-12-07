@@ -1,169 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <base href="." />
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alessio Bianchetti — Senior Software Engineer</title>
+<meta name="description" content="Alessio Bianchetti, senior software engineer. TypeScript, Dart and Java, from product idea to production code.">
+<meta name="theme-color" content="#f1efe9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)">
+<script>
+document.documentElement.classList.add('js');
+try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (_) {}
+</script>
 
-    <meta charset="UTF-8" />
-    <meta content="IE=Edge" http-equiv="X-UA-Compatible" />
+<meta property="og:url" content="https://abianche.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alessio Bianchetti — Senior Software Engineer">
+<meta property="og:description" content="Senior software engineer. Always learning, always building.">
+<meta property="og:image" content="https://abianche.github.io/social_preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alessio Bianchetti — Senior Software Engineer">
+<meta name="twitter:description" content="Senior software engineer. Always learning, always building.">
+<meta name="twitter:image" content="https://abianche.github.io/social_preview.png">
 
-    <!-- iOS meta tags & icons -->
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <meta name="apple-mobile-web-app-title" content="Alessio Bianchetti" />
-    <link rel="apple-touch-icon" href="icons/Icon-192.png" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Cpath d='M8 54 L22 10 H30 L44 54 H35 L26 22 L17 54 Z' fill='%23f1efe9'/%3E%3Crect x='46' y='10' width='10' height='44' fill='%233d2bff'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="images/profile.webp">
 
-    <link rel="stylesheet" type="text/css" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="favicon.png" />
-
-    <title>Alessio Bianchetti</title>
-
-    <!-- HTML Meta Tags -->
-    <meta name="description" content="My personal profile." />
-
-    <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://abianche.github.io/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Alessio Bianchetti" />
-    <meta property="og:description" content="My personal profile." />
-    <meta property="og:image" content="/social_preview.png" />
-
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta property="twitter:domain" content="abianche.github.io" />
-    <meta property="twitter:url" content="https://abianche.github.io/" />
-    <meta name="twitter:title" content="Alessio Bianchetti" />
-    <meta name="twitter:description" content="My personal profile." />
-    <meta name="twitter:image" content="/social_preview.png" />
-
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#212121" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap"
-      as="style"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap"
-        rel="stylesheet"
-        type="text/css"
-      />
-    </noscript>
-    <link
-      rel="preload"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-      as="style"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript>
-      <link
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-        rel="stylesheet"
-        type="text/css>"
-      />
-    </noscript>
-  </head>
-
-  <body>
+<header class="wrap">
+  <div class="bar">
+    <a class="logo" href="./" aria-label="Alessio Bianchetti, home" data-i18n-attr="aria-label:logo.label">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 58 L20 6 H30 L46 58 H36 L25 20 L14 58 Z" fill="currentColor"/><rect x="48" y="6" width="12" height="52" fill="var(--brand)"/></svg>
+      Alessio Bianchetti
+    </a>
+    <nav class="mono" aria-label="Sections" data-i18n-attr="aria-label:nav.label">
+      <a href="#experience" data-i18n="nav.work">Experience</a>
+      <a href="#about" data-i18n="nav.profile">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="right mono">
+      <span class="dot" aria-hidden="true"></span><span id="clock">Online</span>
+      <div class="lang" data-lang-switch role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="en" aria-pressed="true" aria-label="English" lang="en">EN</button>
+        <button type="button" data-lang="it" aria-pressed="false" aria-label="Italiano" lang="it">IT</button>
+      </div>
+      <button type="button" class="theme" id="theme" aria-pressed="false" aria-label="Dark theme" data-i18n-attr="aria-label:theme.label">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
     </div>
-    <div id="content" style="display: none">
-      <div class="header">
-        <div class="header-content">
-          <div class="header-title">ALESSIO BIANCHETTI</div>
-          <div class="header-controls">
-            <a
-              id="get-cv"
-              class="header-button"
-              target="_blank"
-              href="documents/alessio_bianchetti_cv_en.pdf"
-              >GET CV</a
-            >
-            <select id="languageSwitcher">
-              <option value="en">English</option>
-              <option value="it">Italiano</option>
-            </select>
-            <button
-              id="themeToggle"
-              class="header-icon-button"
-              type="button"
-              aria-label="Switch to light theme"
-              aria-pressed="false"
-            >
-              <i id="themeToggleIcon" class="fa-solid fa-moon"></i>
-            </button>
-          </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-meta mono rise">
+      <span data-i18n="hero.meta1">Senior Software Engineer</span>
+      <span>TypeScript · Dart · Java</span>
+      <span><span data-i18n="hero.meta3">Profile</span> — <span id="yr0"></span></span>
+    </div>
+    <h1 class="wordmark" id="wordmark">
+      <span class="sr-only">Alessio Bianchetti</span>
+      <span class="line" aria-hidden="true"><span>A</span><span>L</span><span>E</span><span>S</span><span>S</span><span>I</span><span>O</span></span>
+      <span class="line" aria-hidden="true"><span>B</span><span>I</span><span>A</span><span>N</span><span>C</span><span>H</span><span>E</span><span>T</span><span>T</span><span>I</span></span>
+    </h1>
+    <div class="hero-foot">
+      <figure class="portrait rise">
+        <img src="images/profile.webp" width="242" height="250" alt="Profile picture of Alessio Bianchetti" data-i18n-attr="alt:portrait.alt">
+        <figcaption class="mono">Fig. 01 — A. Bianchetti</figcaption>
+      </figure>
+      <p class="statement rise" data-i18n="hero.statement">Software engineer with a genuine passion for computer science. <b>Always learning, always building.</b></p>
+      <div class="side rise">
+        <dl class="quick">
+          <div><dt class="mono" data-i18n="q.role">Role</dt><dd>Senior Software Developer</dd></div>
+          <div><dt class="mono" data-i18n="q.exp">Experience</dt><dd><span id="yrs">10</span>+ <span data-i18n="q.years">years</span></dd></div>
+          <div><dt class="mono" data-i18n="q.based">Works</dt><dd data-i18n="q.based.v">Remote, from anywhere</dd></div>
+          <div><dt class="mono" data-i18n="q.speaks">Speaks</dt><dd>IT · EN · DE</dd></div>
+        </dl>
+        <a class="cta" href="documents/alessio_bianchetti_cv_en.pdf" target="_blank" rel="noopener"><span data-i18n="hero.cta">Download the CV</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker mono" aria-hidden="true">
+    <div class="ticker-track">
+      <span>TypeScript</span><span>React</span><span>Redux</span><span>Dart</span><span>Flutter</span><span>Java</span><span>Playwright</span><span>Jest</span><span>AWS</span><span>Azure</span><span>AI · MCP</span>
+      <span>TypeScript</span><span>React</span><span>Redux</span><span>Dart</span><span>Flutter</span><span>Java</span><span>Playwright</span><span>Jest</span><span>AWS</span><span>Azure</span><span>AI · MCP</span>
+    </div>
+  </div>
+
+  <section class="wrap" id="experience">
+    <div class="section-label">
+      <h2><span data-i18n="work.title">Experience</span><sup>(03)</sup></h2>
+      <span class="mono" data-i18n="work.hint">Roles &amp; ventures ↓</span>
+    </div>
+
+    <div class="cols index-head mono" aria-hidden="true">
+      <span data-i18n="col.period">Period</span><span data-i18n="col.name">Where</span><span data-i18n="col.role">Role</span><span data-i18n="col.status">Status</span><span></span>
+    </div>
+
+    <a class="row cols" href="https://www.boc-group.com" target="_blank" rel="noopener">
+      <span class="period mono" data-i18n="p1.period">2015 — Now</span>
+      <span class="name"><em>BOC Group</em></span>
+      <span class="role mono" data-i18n="p1.role">Senior Software Developer</span>
+      <span class="status mono pill" data-i18n="p1.status">Current</span>
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="row cols" href="https://althenos.com" target="_blank" rel="noopener">
+      <span class="period mono" data-i18n="p2.period">Now</span>
+      <span class="name"><em>Althenos</em></span>
+      <span class="role mono" data-i18n="p2.role">Founder · Software studio</span>
+      <span class="status mono pill" data-i18n="p2.status">Building</span>
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="row cols past" href="https://www.crownengine.org" target="_blank" rel="noopener">
+      <span class="period mono">2020 — 2025</span>
+      <span class="name"><em>Crown Engine</em></span>
+      <span class="role mono" data-i18n="p3.role">Founder · Non-profit</span>
+      <span class="status mono pill" data-i18n="p3.status">Archive</span>
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+    </a>
+  </section>
+
+  <section class="wrap" id="about">
+    <div class="section-label">
+      <h2 data-i18n="profile.title">About</h2>
+      <span class="mono" data-i18n="profile.hint">Beyond the CV</span>
+    </div>
+    <div class="about">
+      <p class="lead rise" data-i18n="profile.lead">I've always had a genuine passion for computer science. I like keeping up with new ideas, <span class="acc">trying them out early</span>, and turning them into software that holds up.</p>
+
+      <div class="steps">
+        <div class="step rise">
+          <span class="mono" data-i18n="s1.k">01 / Build</span>
+          <h3 data-i18n="s1.h">Lead developer</h3>
+          <p data-i18n="s1.p">Lead on several core products: requirements, specifications, architecture and the code itself. Reviews, tests and performance included.</p>
+        </div>
+        <div class="step rise">
+          <span class="mono" data-i18n="s2.k">02 / Learn</span>
+          <h3 data-i18n="s2.h">Always early</h3>
+          <p data-i18n="s2.p">I enjoy constantly building new skills and mentoring others while I do. Lately that means AI tooling and MCP.</p>
+        </div>
+        <div class="step rise">
+          <span class="mono" data-i18n="s3.k">03 / Balance</span>
+          <h3 data-i18n="s3.h">Off the keyboard</h3>
+          <p data-i18n="s3.p">Combat sports keep me active, focused and balanced: qualities I bring into my professional life as well.</p>
         </div>
       </div>
 
-      <div class="centered-image">
-        <img
-          src="./images/profile.webp"
-          height="250"
-          width="242"
-          alt="profile"
-        />
-      </div>
-
-      <div class="centered-content">
-        <h1>Senior Software Engineer</h1>
-
-        <h2>Master of Science</h2>
-
-        <h5>Computer Science · Business Information Systems</h5>
-
-        <p id="desc1" class="text"></p>
-        <p id="desc2" class="text"></p>
-        <p id="desc3" class="text"></p>
-        <p id="desc4" class="text"></p>
-        <p id="desc5" class="text"></p>
-
-        <div class="social">
-          <a
-            href="mailto:abianche@protonmail.com"
-            aria-label="Send email"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-solid fa-envelope"></i>
-          </a>
-          <a
-            href="https://github.com/abianche"
-            aria-label="Open GitHub profile"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a
-            href="https://www.linkedin.com/in/alessio-bianchetti"
-            aria-label="Open LinkedIn profile"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-          <a
-            href="https://www.instagram.com/alessio.bianchetti"
-            aria-label="Open Instagram profile"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-instagram"></i>
-          </a>
-        </div>
-      </div>
-
-      <div class="footer">
-        <p id="copyright"></p>
-        <p>All rights reserved</p>
-      </div>
+      <dl class="spec">
+        <div><dt class="mono" data-i18n="f.edu">Education</dt><dd data-i18n="f.edu.v">MSc Computer Science, University of Camerino, 110/110 cum laude<br>MSc Business Information Systems, FHNW, summa cum laude</dd></div>
+        <div><dt class="mono" data-i18n="f.stack">Stack</dt><dd>TypeScript, JavaScript, Dart, Java · React, Redux, Flutter · Playwright, Jest</dd></div>
+        <div><dt class="mono" data-i18n="f.platforms">Platforms</dt><dd>AWS, Azure, Jenkins, Atlassian</dd></div>
+        <div><dt class="mono" data-i18n="f.lang">Languages</dt><dd data-i18n="f.lang.v">Italian (native) · English (C2) · German (A1)</dd></div>
+        <div><dt class="mono" data-i18n="f.mode">Mode</dt><dd data-i18n="f.mode.v">Remote</dd></div>
+      </dl>
     </div>
-    <script src="./script.js"></script>
-  </body>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <span class="mono" data-i18n="contact.k">Contact</span>
+        <h2 data-i18n="contact.h">Let's build<br>something.</h2>
+        <ul class="socials mono">
+          <li><a href="https://github.com/abianche" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/alessio-bianchetti" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://www.instagram.com/alessio.bianchetti" target="_blank" rel="noopener">Instagram ↗</a></li>
+        </ul>
+      </div>
+      <a class="mail" href="mailto:abianche@protonmail.com">abianche@protonmail.com
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer class="mono">
+  <div class="wrap">
+    <span>© <span id="yr"></span> Alessio Bianchetti</span>
+    <span data-i18n="footer.tag">Hand-built. No frameworks.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
