@@ -1,2 +1,4 @@
-User-Agent: *
-Disallow: 
+User-agent: *
+Allow: /
+
+Sitemap: https://abianche.github.io/sitemap.xml
