@@ -133,10 +133,9 @@ header, main, footer { position: relative; z-index: 1; }
 }
 .wordmark {
   margin: 0; font-weight: 700; text-transform: uppercase; user-select: none;
-  font-size: clamp(40px, 13.6vw, 192px); line-height: .82; letter-spacing: -.05em;
+  font-size: clamp(40px, 14.6vw, 208px); line-height: .84; letter-spacing: -.03em;
 }
-.wordmark .line { display: flex; justify-content: space-between; }
-.wordmark .line:nth-child(2) { justify-content: flex-start; }
+.wordmark .line { display: flex; justify-content: flex-start; }
 .wordmark .line + .line { margin-top: .04em; }
 .wordmark .line span { display: inline-block; transition: font-weight .25s ease-out, color .25s; }
 .wordmark .line span.hot { color: var(--accent); }
