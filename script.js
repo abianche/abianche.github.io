@@ -16,7 +16,7 @@
     'hero.statement': 'Ingegnere del software con una vera passione per l’informatica. <b>Sempre a imparare, sempre a costruire.</b>',
     'hero.side': 'Senior Software Developer in BOC Group dal 2015 e fondatore di Althenos. Lavoro da remoto, efficace ovunque.',
     'hero.cta': 'Scarica il CV',
-    'portrait.alt': 'Immagine del profilo di Alessio Bianchetti',
+    'portrait.alt': 'Logo di Althenos',
     'contact.k': 'Contatti',
     'contact.h': 'Costruiamo<br>qualcosa.',
     'footer.tag': 'Fatto a mano. Nessun framework.',
