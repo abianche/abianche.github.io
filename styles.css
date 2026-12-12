@@ -163,10 +163,6 @@ header, main, footer { position: relative; z-index: 1; }
 .cta:hover { background: var(--accent); color: #fff; }
 .cta svg { width: 18px; height: 18px; transition: transform .25s; }
 .cta:hover svg { transform: translateY(3px); }
-.quick { margin: 0; border-top: 1px solid var(--rule); }
-.quick > div { display: flex; justify-content: space-between; gap: 12px; padding-block: 9px; border-bottom: 1px solid var(--rule); }
-.quick dt { color: var(--mute); padding-top: 2px; }
-.quick dd { margin: 0; color: var(--ink); text-align: right; }
 @media (max-width: 1080px) {
   .hero-foot .statement { grid-column: 1 / -1; }
   .hero-foot .side { grid-column: 1 / -1; }
