@@ -13,6 +13,7 @@
     'theme.label': 'Tema scuro',
     'nav.contact': 'Contatti',
     'hero.meta1': 'Senior Software Engineer',
+    'hero.meta2': 'Laurea magistrale — Informatica · Business Information Systems',
     'hero.statement': 'Ingegnere del software con una vera passione per l’informatica. <b>Sempre a imparare, sempre a costruire.</b>',
     'hero.side': 'Senior Software Developer in BOC Group dal 2015 e fondatore di Althenos. Lavoro da remoto, efficace ovunque.',
     'hero.cta': 'Scarica il CV',
