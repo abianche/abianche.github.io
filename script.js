@@ -11,7 +11,6 @@
     'nav.label': 'Sezioni',
     'lang.label': 'Lingua',
     'theme.label': 'Tema scuro',
-    'nav.profile': 'Chi sono',
     'nav.contact': 'Contatti',
     'hero.meta1': 'Senior Software Engineer',
     'hero.statement': 'Ingegnere del software con una vera passione per l’informatica. <b>Sempre a imparare, sempre a costruire.</b>',
@@ -23,23 +22,9 @@
     'q.based': 'Lavoro',
     'q.based.v': 'Da remoto, ovunque',
     'q.speaks': 'Lingue',
-    'p1.role': 'Senior Software Developer',
-    'p1.period': '2015 — Oggi',
-    'p2.role': 'Fondatore · Studio software',
-    'p2.period': 'Oggi',
-    'p3.role': 'Fondatore · No profit',
-    'profile.title': 'Chi sono',
-    'profile.hint': 'Ruoli e background',
-    'profile.lead': 'Ho sempre avuto una vera passione per l’informatica. Mi piace seguire le nuove idee, <span class="acc">provarle tra i primi</span> e trasformarle in software che regge nel tempo.',
     'portrait.alt': 'Immagine del profilo di Alessio Bianchetti',
     'contact.k': 'Contatti',
     'contact.h': 'Costruiamo<br>qualcosa.',
-    'a.k1': 'Costruire',
-    'a.t1': 'Lead developer su prodotti principali: dai requisiti all’architettura, al codice, ai test e alle revisioni.',
-    'a.k2': 'Imparare',
-    'a.t2': 'Sviluppo sempre nuove competenze e faccio da mentore ad altri. Ultimamente: strumenti di IA e MCP.',
-    'a.k3': 'Equilibrio',
-    'a.t3': 'Gli sport da combattimento mi mantengono attivo, concentrato ed equilibrato.',
     'footer.tag': 'Fatto a mano. Nessun framework.',
   };
 
@@ -155,10 +140,4 @@
     }));
   }
 
-  /* ---------- work rows: spotlight follows the cursor ---------- */
-  document.querySelectorAll('.row').forEach((row) => {
-    row.addEventListener('pointermove', (e) => {
-      row.style.setProperty('--mx', (e.clientX - row.getBoundingClientRect().left) + 'px');
-    });
-  });
 })();
