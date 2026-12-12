@@ -169,24 +169,6 @@ header, main, footer { position: relative; z-index: 1; }
 }
 
 
-/* ---------- ticker ---------- */
-.ticker { margin-top: clamp(50px, 7vw, 90px); background: var(--ink); color: var(--bg); overflow: hidden; padding-block: 14px; }
-.ticker-track { display: flex; gap: 40px; width: max-content; animation: tick 40s linear infinite; }
-.ticker-track span { display: flex; align-items: center; gap: 40px; white-space: nowrap; }
-.ticker-track span::after { content: ""; width: 8px; height: 8px; background: var(--accent); }
-@keyframes tick { to { transform: translateX(-50%); } }
-
-/* ---------- section labels ---------- */
-.section-label {
-  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
-  padding-block: clamp(70px, 9vw, 120px) 18px; border-bottom: 1px solid var(--ink);
-}
-.section-label h2 { font-size: clamp(36px, 5vw, 72px); font-weight: 500; letter-spacing: -.035em; margin: 0; line-height: 1; }
-.section-label h2 sup {
-  font-family: var(--mono); font-size: 14px; font-weight: 400; letter-spacing: 0;
-  vertical-align: top; margin-left: 8px; color: var(--accent);
-}
-
 /* ---------- portrait ---------- */
 .portrait { margin: 0; align-self: start; }
 .portrait img {
@@ -196,7 +178,7 @@ header, main, footer { position: relative; z-index: 1; }
 .portrait figcaption { margin-top: 10px; color: var(--mute); border-top: 1px solid var(--rule); padding-top: 8px; }
 
 /* ---------- contact ---------- */
-.contact { margin-top: clamp(40px, 5vw, 70px); background: var(--brand); color: #fff; }
+.contact { margin-top: clamp(60px, 8vw, 110px); background: var(--brand); color: #fff; }
 .contact ::selection { background: #fff; color: var(--brand); }
 .contact .wrap {
   padding-block: clamp(60px, 8vw, 110px);
