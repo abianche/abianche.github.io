@@ -16,12 +16,6 @@
     'hero.statement': 'Ingegnere del software con una vera passione per l’informatica. <b>Sempre a imparare, sempre a costruire.</b>',
     'hero.side': 'Senior Software Developer in BOC Group dal 2015 e fondatore di Althenos. Lavoro da remoto, efficace ovunque.',
     'hero.cta': 'Scarica il CV',
-    'q.role': 'Ruolo',
-    'q.exp': 'Esperienza',
-    'q.years': 'anni',
-    'q.based': 'Lavoro',
-    'q.based.v': 'Da remoto, ovunque',
-    'q.speaks': 'Lingue',
     'portrait.alt': 'Immagine del profilo di Alessio Bianchetti',
     'contact.k': 'Contatti',
     'contact.h': 'Costruiamo<br>qualcosa.',
@@ -82,7 +76,6 @@
 
   const year = new Date().getFullYear();
   $('#yr').textContent = year;
-  $('#yrs').textContent = year - 2016; /* full years since October 2015 */
 
   /* ---------- live clock, formatted in the page language ---------- */
   const clock = $('#clock');
