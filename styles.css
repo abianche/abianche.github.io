@@ -196,7 +196,7 @@ header, main, footer { position: relative; z-index: 1; }
 .portrait figcaption { margin-top: 10px; color: var(--mute); border-top: 1px solid var(--rule); padding-top: 8px; }
 
 /* ---------- contact ---------- */
-.contact { margin-top: clamp(80px, 10vw, 140px); background: var(--brand); color: #fff; }
+.contact { margin-top: clamp(40px, 5vw, 70px); background: var(--brand); color: #fff; }
 .contact ::selection { background: #fff; color: var(--brand); }
 .contact .wrap {
   padding-block: clamp(60px, 8vw, 110px);
