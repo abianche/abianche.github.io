@@ -190,10 +190,9 @@ header, main, footer { position: relative; z-index: 1; }
 /* ---------- portrait ---------- */
 .portrait { margin: 0; align-self: start; }
 .portrait img {
-  display: block; width: 100%; height: auto; aspect-ratio: 242 / 250; object-fit: cover;
-  filter: grayscale(1) contrast(1.05); transition: filter .5s;
+  display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
+  outline: 1px solid var(--rule); outline-offset: -1px;
 }
-.portrait:hover img { filter: none; }
 .portrait figcaption { margin-top: 10px; color: var(--mute); border-top: 1px solid var(--rule); padding-top: 8px; }
 
 /* ---------- contact ---------- */
