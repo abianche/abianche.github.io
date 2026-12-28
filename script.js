@@ -12,7 +12,7 @@
     'lang.label': 'Lingua',
     'theme.label': 'Tema scuro',
     'nav.contact': 'Contatti',
-    'hero.statement': 'Più di dieci anni a costruire software.<br><b>Sempre tra i primi a provare il nuovo.</b>',
+    'hero.statement': 'Più di dieci anni a costruire software.<br><b>Ancora in prima fila per ciò che verrà.</b>',
     'hero.side': 'Senior Software Developer in BOC Group dal 2015 e fondatore di Althenos. Lavoro da remoto, efficace ovunque.',
     'hero.cta': 'Scarica il CV',
     'portrait.alt': 'Logo di Althenos',
