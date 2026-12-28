@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="Althenos">
+  <rect width="64" height="64" fill="#111111"/>
+  <g transform="translate(32 32) scale(.72) translate(-32 -32)">
+    <path d="M32 6 L58 58 H46 L32 30 L18 58 H6 Z" fill="#f1efe9"/>
+    <rect x="26" y="44" width="12" height="7" fill="#3d2bff"/>
+  </g>
+</svg>
