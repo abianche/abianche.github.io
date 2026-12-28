@@ -13,11 +13,10 @@
     'theme.label': 'Tema scuro',
     'nav.contact': 'Contatti',
     'hero.statement': 'Più di dieci anni a costruire software.<br><b>Ancora in prima fila per ciò che verrà.</b>',
-    'hero.side': 'Senior Software Developer in BOC Group dal 2015 e fondatore di Althenos. Lavoro da remoto, efficace ovunque.',
     'hero.cta': 'Scarica il CV',
     'portrait.alt': 'Logo di Althenos',
     'contact.k': 'Contatti',
-    'contact.h': 'Costruiamo<br>qualcosa.',
+    'contact.h': 'Costruiamo<br><em>qualcosa.</em>',
     'footer.tag': 'Fatto a mano. Nessun framework.',
   };
 
@@ -110,8 +109,14 @@
     document.querySelectorAll('.rise').forEach((el) => el.classList.add('in'));
   }
 
-  /* ---------- wordmark: letters gain weight near the cursor ---------- */
-  const letters = [...document.querySelectorAll('#wordmark .line span')];
+  /* ---------- name: split into letters that lift toward the cursor ---------- */
+  const name = $('#wordmark');
+  name.querySelectorAll('.line').forEach((line) => {
+    line.innerHTML = [...line.textContent].map((c) => `<span class="ch">${c}</span>`).join('');
+  });
+  requestAnimationFrame(() => name.classList.add('in'));
+
+  const letters = [...name.querySelectorAll('.ch')];
   if (!reduce && matchMedia('(hover: hover)').matches) {
     let frame = 0;
     addEventListener('pointermove', (e) => {
@@ -120,16 +125,15 @@
         for (const l of letters) {
           const r = l.getBoundingClientRect();
           const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));
-          const k = Math.max(0, 1 - d / 360);
-          l.style.fontWeight = Math.round(300 + 400 * k);
-          l.classList.toggle('hot', k > 0.72);
+          const k = Math.max(0, 1 - d / 320);
+          l.style.transform = k ? `translateY(${(-0.09 * k).toFixed(3)}em)` : '';
+          l.classList.toggle('hot', k > 0.6);
         }
       });
     }, { passive: true });
     document.addEventListener('pointerleave', () => letters.forEach((l) => {
-      l.style.fontWeight = '';
+      l.style.transform = '';
       l.classList.remove('hot');
     }));
   }
-
 })();
