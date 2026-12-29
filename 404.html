@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Alessio Bianchetti</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)" data-scheme="light">
+<meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)" data-scheme="dark">
+<script>
+try {
+  const t = localStorage.getItem('ab.theme');
+  if (t === 'light' || t === 'dark') {
+    document.documentElement.dataset.theme = t;
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => { m.media = m.dataset.scheme === t ? 'all' : 'not all'; });
+  }
+} catch (_) {}
+</script>
+<!-- root-relative paths: GitHub Pages serves this file at any depth -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main class="hero wrap">
+  <p class="edu"><span id="kicker">Error 404</span></p>
+  <h1 class="name"><span class="line" id="l1">Page not</span> <span class="line last" id="l2">found.</span></h1>
+  <div class="hero-foot">
+    <p class="statement" id="text">There is nothing at this address.</p>
+    <a class="cta" href="/">
+      <span id="home">Go to the home page</span>
+      <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </a>
+  </div>
+</main>
+<script>
+/* same language order as script.js, without the ?lang= step */
+(() => {
+  let lang = null;
+  try { lang = localStorage.getItem('ab.lang'); } catch (_) {}
+  if (lang !== 'en' && lang !== 'it') {
+    lang = (navigator.languages || [navigator.language]).map((l) => String(l || '').slice(0, 2).toLowerCase()).find((l) => l === 'en' || l === 'it');
+  }
+  if (lang !== 'it') return;
+  document.documentElement.lang = 'it';
+  document.title = 'Pagina non trovata — Alessio Bianchetti';
+  const it = { kicker: 'Errore 404', l1: 'Pagina', l2: 'non trovata.', text: 'A questo indirizzo non c’è nulla.', home: 'Vai alla pagina iniziale' };
+  for (const id in it) document.getElementById(id).textContent = it[id];
+})();
+</script>
+</body>
+</html>
