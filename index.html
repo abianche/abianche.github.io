@@ -8,17 +8,14 @@
 <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)" data-scheme="light">
 <meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)" data-scheme="dark">
 <script>
-/* Italian visitors go to /it/. Order: ?lang=xx > saved choice > device language.
+/* Italian visitors go to /it/: the saved choice decides, or else the device language.
    Coming from /it/ means the visitor just asked for English, so stay. */
 (() => {
+  if (document.referrer.startsWith(new URL('it/', location.href).href)) return;
   const ok = (l) => l === 'en' || l === 'it';
-  let lang = new URLSearchParams(location.search).get('lang');
-  if (ok(lang)) { try { localStorage.setItem('ab.lang', lang); } catch (_) {} }
-  else {
-    if (document.referrer.startsWith(new URL('it/', location.href).href)) return;
-    try { lang = localStorage.getItem('ab.lang'); } catch (_) {}
-    if (!ok(lang)) lang = (navigator.languages || [navigator.language]).map((l) => String(l || '').slice(0, 2).toLowerCase()).find(ok);
-  }
+  let lang = null;
+  try { lang = localStorage.getItem('ab.lang'); } catch (_) {}
+  if (!ok(lang)) lang = (navigator.languages || [navigator.language]).map((l) => String(l || '').slice(0, 2).toLowerCase()).find(ok);
   if (lang === 'it') location.replace('it/' + location.hash);
 })();
 </script>
