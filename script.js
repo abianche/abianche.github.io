@@ -100,7 +100,7 @@
   const syncTheme = () => themeBtn.setAttribute('aria-pressed', String(isDark()));
   themeBtn.addEventListener('click', () => {
     const next = isDark() ? 'light' : 'dark';
-    root.dataset.theme = next;
+    applyTheme(next); /* defined in the head of index.html */
     save('ab.theme', next);
     syncTheme();
   });
