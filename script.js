@@ -1,82 +1,10 @@
 (() => {
-  /* ---------- i18n ----------
-   * English lives in the HTML. Italian strings are below.
-   * Elements with data-i18n get their innerHTML swapped;
-   * data-i18n-attr="attr:key;attr2:key2" swaps attributes.
-   * Order: ?lang=xx > saved choice > device language > English. */
-  const IT = {
-    'meta.title': 'Alessio Bianchetti — Senior Software Engineer',
-    'meta.description': 'Alessio Bianchetti, senior software engineer. TypeScript e Dart, dall’idea al codice in produzione.',
-    'logo.label': 'Alessio Bianchetti, pagina iniziale',
-    'nav.label': 'Sezioni',
-    'lang.label': 'Lingua',
-    'theme.label': 'Tema scuro',
-    'nav.contact': 'Contatti',
-    'hero.statement': 'Più di dieci anni a costruire software.<br><b>Ancora in prima fila per ciò che verrà.</b>',
-    'hero.cta': 'Scarica il CV',
-    'hero.cv': 'documents/alessio_bianchetti_cv_it.pdf',
-    'portrait.alt': 'Logo di Althenos',
-    'contact.k': 'Contatti',
-    'contact.h': 'Costruiamo<br><em>qualcosa.</em>',
-    'footer.tag': 'Fatto a mano. Nessun framework.',
-  };
-
-  const SUPPORTED = ['en', 'it'];
-  const STORE = 'ab.lang';
+  const lang = document.documentElement.lang;
   const save = (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} };
-  const load = (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } };
 
-  const meta = document.querySelector('meta[name="description"]');
-  const textNodes = [...document.querySelectorAll('[data-i18n]')];
-  const attrNodes = [...document.querySelectorAll('[data-i18n-attr]')];
-  const parseAttrs = (el) => el.dataset.i18nAttr.split(';').filter(Boolean).map((p) => p.split(':').map((s) => s.trim()));
-
-  /* capture the English already in the page so we can switch back */
-  const EN = { 'meta.title': document.title, 'meta.description': meta ? meta.content : '' };
-  textNodes.forEach((el) => { if (!(el.dataset.i18n in EN)) EN[el.dataset.i18n] = el.innerHTML; });
-  attrNodes.forEach((el) => parseAttrs(el).forEach(([a, k]) => { if (!(k in EN)) EN[k] = el.getAttribute(a); }));
-  const dict = { en: EN, it: IT };
-
-  let lang = 'en';
-  const listeners = [];
-  const t = (key) => dict[lang][key] ?? EN[key] ?? key;
-
-  function detectLang() {
-    const q = new URLSearchParams(location.search).get('lang');
-    if (SUPPORTED.includes(q)) { save(STORE, q); return q; }
-    const s = load(STORE);
-    if (SUPPORTED.includes(s)) return s;
-    for (const l of navigator.languages || [navigator.language]) {
-      const base = String(l || '').slice(0, 2).toLowerCase();
-      if (SUPPORTED.includes(base)) return base;
-    }
-    return 'en';
-  }
-
-  function setLang(next, persist) {
-    lang = SUPPORTED.includes(next) ? next : 'en';
-    if (persist) save(STORE, lang);
-    document.documentElement.lang = lang;
-    textNodes.forEach((el) => { const v = t(el.dataset.i18n); if (el.innerHTML !== v) el.innerHTML = v; });
-    attrNodes.forEach((el) => parseAttrs(el).forEach(([a, k]) => el.setAttribute(a, t(k))));
-    document.title = t('meta.title');
-    if (meta) meta.content = t('meta.description');
-    document.querySelectorAll('[data-lang-switch] [data-lang]').forEach((b) =>
-      b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-    listeners.forEach((fn) => fn());
-  }
-
-  document.querySelectorAll('[data-lang-switch] [data-lang]').forEach((b) =>
-    b.addEventListener('click', () => {
-      setLang(b.dataset.lang, true);
-      /* ?lang= wins on load, so keep it in step with the choice */
-      const url = new URL(location.href);
-      if (url.searchParams.has('lang')) {
-        url.searchParams.set('lang', lang);
-        history.replaceState(history.state, '', url);
-      }
-    }));
-  setLang(detectLang(), false);
+  /* ---------- language: / is English, /it/ is Italian; remember the pick ---------- */
+  document.querySelectorAll('[data-lang]').forEach((a) =>
+    a.addEventListener('click', () => save('ab.lang', a.dataset.lang)));
 
   const $ = (s) => document.querySelector(s);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -91,7 +19,6 @@
   };
   tick();
   setInterval(tick, 1000);
-  listeners.push(tick);
 
   /* ---------- theme: follows the device until the visitor picks one ---------- */
   const root = document.documentElement;
@@ -101,7 +28,7 @@
   const syncTheme = () => themeBtn.setAttribute('aria-pressed', String(isDark()));
   themeBtn.addEventListener('click', () => {
     const next = isDark() ? 'light' : 'dark';
-    applyTheme(next); /* defined in the head of index.html */
+    applyTheme(next); /* defined in the head of each page */
     save('ab.theme', next);
     syncTheme();
   });

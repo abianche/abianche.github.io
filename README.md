@@ -9,7 +9,7 @@ My personal page, live at **[abianche.github.io](https://abianche.github.io/)**.
 
 Plain HTML, CSS and JavaScript, with no frameworks, dependencies or build step.
 
-- **English and Italian.** The page follows the device language until you pick one. `?lang=en` or `?lang=it` links straight to a language.
+- **English and Italian.** English is at `/`, Italian at [`/it/`](https://abianche.github.io/it/). `/` sends visitors to the Italian page if their device is in Italian, until they pick a language.
 - **Light and dark themes.** The theme follows the device until you pick one.
 - **Self-hosted fonts.** Instrument Serif and Geist are served from this repo.
 - **Reduced motion.** Animations respect the `prefers-reduced-motion` setting.
@@ -26,15 +26,16 @@ Then open <http://localhost:8000>. Any static file server works.
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The page, with the English text |
-| `script.js` | Italian text, language and theme switches, clock, animations |
-| `styles.css` | All styles, shared with the 404 page |
+| `index.html` | The English page |
+| `it/index.html` | The Italian page |
+| `script.js` | Theme switch, clock and animations, shared by both pages |
+| `styles.css` | All styles, shared by every page |
 | `404.html` | The "page not found" page, with its own Italian text |
 | `cv/` | The CV's content, layout and build script |
 | `documents/` | The CV PDFs, built from `cv/` |
 | `fonts/` | Font files and their licences |
 
-To change a piece of text, edit the English in `index.html` and the string with the same `data-i18n` key in `script.js`.
+The two pages have the same markup, so make every change in both `index.html` and `it/index.html`.
 
 ## Update the CV
 

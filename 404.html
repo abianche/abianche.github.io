@@ -28,14 +28,14 @@ try {
   <h1 class="name"><span class="line" id="l1">Page not</span> <span class="line last" id="l2">found.</span></h1>
   <div class="hero-foot">
     <p class="statement" id="text">There is nothing at this address.</p>
-    <a class="cta" href="/">
+    <a class="cta" id="link" href="/">
       <span id="home">Go to the home page</span>
       <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
     </a>
   </div>
 </main>
 <script>
-/* same language order as script.js, without the ?lang= step */
+/* same language order as index.html, without the ?lang= step */
 (() => {
   let lang = null;
   try { lang = localStorage.getItem('ab.lang'); } catch (_) {}
@@ -46,6 +46,7 @@ try {
   document.documentElement.lang = 'it';
   document.title = 'Pagina non trovata — Alessio Bianchetti';
   const it = { kicker: 'Errore 404', l1: 'Pagina', l2: 'non trovata.', text: 'A questo indirizzo non c’è nulla.', home: 'Vai alla pagina iniziale' };
+  document.getElementById('link').href = '/it/';
   for (const id in it) document.getElementById(id).textContent = it[id];
 })();
 </script>
