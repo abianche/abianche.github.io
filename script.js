@@ -14,6 +14,7 @@
     'nav.contact': 'Contatti',
     'hero.statement': 'Più di dieci anni a costruire software.<br><b>Ancora in prima fila per ciò che verrà.</b>',
     'hero.cta': 'Scarica il CV',
+    'hero.cv': 'documents/alessio_bianchetti_cv_it.pdf',
     'portrait.alt': 'Logo di Althenos',
     'contact.k': 'Contatti',
     'contact.h': 'Costruiamo<br><em>qualcosa.</em>',

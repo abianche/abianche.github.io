@@ -30,10 +30,27 @@ Then open <http://localhost:8000>. Any static file server works.
 | `script.js` | Italian text, language and theme switches, clock, animations |
 | `styles.css` | All styles, shared with the 404 page |
 | `404.html` | The "page not found" page, with its own Italian text |
-| `documents/` | The CV |
+| `cv/` | The CV's content, layout and build script |
+| `documents/` | The CV PDFs, built from `cv/` |
 | `fonts/` | Font files and their licences |
 
 To change a piece of text, edit the English in `index.html` and the string with the same `data-i18n` key in `script.js`.
+
+## Update the CV
+
+Edit `cv/cv.json`, then build the English and Italian PDFs in `documents/`:
+
+```sh
+node cv/build.mjs
+```
+
+It needs Node 22 or later and a Chromium-based browser (Chrome, Chromium, Brave or Edge). If yours isn't found, set `CHROME_PATH` to its executable.
+
+- Text that differs by language is written as `{ "en": "…", "it": "…" }`. Anything else is shared by both.
+- Dates are `YYYY-MM` or `YYYY`. Leave out `end` for something still going.
+- The layout is in `cv/template.mjs` and `cv/style.css`.
+
+Everything in this repo is public, so keep private details out of `cv.json`.
 
 ## Deployment
 

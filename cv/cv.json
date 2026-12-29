@@ -1,0 +1,147 @@
+{
+  "name": "Alessio Bianchetti",
+  "title": "Senior Software Engineer",
+  "photo": "photo.jpg",
+  "location": { "en": "Italy · Remote", "it": "Italia · Da remoto" },
+  "email": "abianche@protonmail.com",
+  "links": [
+    { "label": "abianche.github.io", "url": "https://abianche.github.io" },
+    { "label": "github.com/abianche", "url": "https://github.com/abianche" },
+    { "label": "linkedin.com/in/alessio-bianchetti", "url": "https://www.linkedin.com/in/alessio-bianchetti" }
+  ],
+  "summary": {
+    "en": "Full-stack software engineer with over 10 years of experience designing and building scalable, maintainable products in TypeScript, Dart and Java. I care about code quality and performance, and I support junior developers through mentoring and code reviews. I like picking up new technologies early and putting them to practical use.",
+    "it": "Software engineer full-stack con oltre 10 anni di esperienza nella progettazione e nello sviluppo di prodotti scalabili e manutenibili in TypeScript, Dart e Java. Tengo alla qualità del codice e alle performance, e affianco gli sviluppatori junior con mentoring e code review. Mi piace provare presto le nuove tecnologie e metterle in pratica."
+  },
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "organization": "BOC Group",
+      "url": "https://www.boc-group.com",
+      "location": "Vienna, Austria",
+      "start": "2015-10",
+      "highlights": [
+        {
+          "en": "Lead developer of ADOGRC (adogrc.com), BOC Group’s governance, risk and compliance product, and of other services.",
+          "it": "Lead developer di ADOGRC (adogrc.com), il prodotto di BOC Group per governance, risk e compliance, e di altri servizi."
+        },
+        {
+          "en": "Analyze requirements, define specifications, and design, build and integrate scalable software systems.",
+          "it": "Analisi dei requisiti, definizione delle specifiche e progettazione, sviluppo e integrazione di sistemi software scalabili."
+        },
+        {
+          "en": "Review code, define and apply development standards, and mentor junior developers.",
+          "it": "Code review, definizione e applicazione degli standard di sviluppo e mentoring di sviluppatori junior."
+        },
+        {
+          "en": "Resolve complex bugs and performance issues, and write automated tests.",
+          "it": "Risoluzione di bug complessi e problemi di performance, e scrittura di test automatici."
+        },
+        {
+          "en": "Work with product, business and operations teams to deliver solutions in an agile process.",
+          "it": "Collaborazione con i team product, business e operations in un processo agile."
+        }
+      ]
+    },
+    {
+      "role": { "en": "Intern", "it": "Tirocinante" },
+      "organization": "BOC Group",
+      "url": "https://www.boc-group.com",
+      "location": "Vienna, Austria",
+      "start": "2015-04",
+      "end": "2015-09",
+      "summary": {
+        "en": "Master’s thesis on integrated enterprise platforms, connecting the ADONIS and ADOIT modeling tools with Microsoft SharePoint and Atlassian Confluence.",
+        "it": "Tesi di laurea magistrale sulle piattaforme enterprise integrate, collegando gli strumenti di modellazione ADONIS e ADOIT con Microsoft SharePoint e Atlassian Confluence."
+      }
+    },
+    {
+      "role": { "en": "Co-Founder", "it": "Co-fondatore" },
+      "organization": "The Crown Foundation",
+      "url": "https://www.crownengine.org",
+      "location": { "en": "Italy", "it": "Italia" },
+      "start": "2020-12",
+      "end": "2025-10",
+      "summary": {
+        "en": "Non-profit organization developing and promoting complete, free and open-source technology for creating video games and other real-time multimedia applications.",
+        "it": "Organizzazione non profit per lo sviluppo e la promozione di tecnologie complete, libere e open source per la creazione di videogiochi e altre applicazioni multimediali real-time."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Laternote",
+      "url": "https://github.com/abianche/laternote",
+      "tech": "Althenos · Flutter",
+      "summary": {
+        "en": "Time-capsule app for iOS and Android: write a message, seal it, and rediscover it on a future date.",
+        "it": "App capsula del tempo per iOS e Android: scrivi un messaggio, sigillalo e riscoprilo in una data futura."
+      }
+    },
+    {
+      "name": "Starling",
+      "url": "https://github.com/abianche/starling",
+      "tech": "Althenos · Flutter, Flame",
+      "summary": {
+        "en": "Offline virtual pet game for iOS and Android that lives in real time. In development.",
+        "it": "Gioco offline per iOS e Android con un animale virtuale che vive in tempo reale. In sviluppo."
+      }
+    },
+    {
+      "name": { "en": "Crown Engine website", "it": "Sito di Crown Engine" },
+      "url": "https://www.crownengine.org",
+      "tech": "Gatsby, Tailwind CSS",
+      "summary": {
+        "en": "Website of the open-source Crown game engine.",
+        "it": "Sito web del motore di gioco open source Crown."
+      }
+    }
+  ],
+  "projectsNote": {
+    "en": "I publish my personal projects as Althenos (althenos.com).",
+    "it": "Pubblico i miei progetti personali come Althenos (althenos.com)."
+  },
+  "skills": [
+    { "label": { "en": "Languages", "it": "Linguaggi" }, "items": ["TypeScript", "JavaScript", "Dart", "Java"] },
+    { "label": "Web", "items": ["React", "Redux", "Next.js", "Tailwind CSS"] },
+    { "label": "Mobile", "items": ["Flutter", "Flame", "iOS", "Android"] },
+    { "label": { "en": "AI-assisted development", "it": "Sviluppo con l’IA" }, "items": ["Claude Code", "Codex", "Cursor", "Model Context Protocol (MCP)"] },
+    { "label": { "en": "Testing and quality", "it": "Test e qualità" }, "items": ["Playwright", "Jest", "WebdriverIO", "Code review"] },
+    { "label": { "en": "Cloud and DevOps", "it": "Cloud e DevOps" }, "items": ["AWS", "Azure", "Jenkins", "GitHub Actions", "Atlassian (Jira, Confluence)"] }
+  ],
+  "education": [
+    {
+      "degree": { "en": "Master’s Degree in Business Information Systems", "it": "Laurea magistrale in Business Information Systems" },
+      "school": "University of Applied Sciences and Arts Northwestern Switzerland (FHNW)",
+      "url": "https://www.fhnw.ch",
+      "start": "2014",
+      "end": "2015",
+      "detail": "Summa cum laude"
+    },
+    {
+      "degree": { "en": "Master’s Degree in Computer Science", "it": "Laurea magistrale in Informatica" },
+      "school": { "en": "University of Camerino", "it": "Università di Camerino" },
+      "url": "https://www.unicam.it",
+      "start": "2013",
+      "end": "2015",
+      "detail": { "en": "Double degree with FHNW, 110/110 cum laude", "it": "Doppio titolo con FHNW, 110/110 e lode" }
+    },
+    {
+      "degree": { "en": "Bachelor’s Degree in Computer Science", "it": "Laurea triennale in Informatica" },
+      "school": { "en": "University of Camerino", "it": "Università di Camerino" },
+      "url": "https://www.unicam.it",
+      "start": "2009",
+      "end": "2013"
+    }
+  ],
+  "certifications": [
+    "Cisco Certified Network Associate Routing and Switching (CCNA)",
+    "AI Essentials and Secure Tool Usage",
+    "Security and Compliance Fundamentals"
+  ],
+  "languages": [
+    { "name": { "en": "Italian", "it": "Italiano" }, "level": { "en": "Native", "it": "Madrelingua" } },
+    { "name": { "en": "English", "it": "Inglese" }, "level": "C2" },
+    { "name": { "en": "German", "it": "Tedesco" }, "level": "A1" }
+  ]
+}
