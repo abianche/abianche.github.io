@@ -5,13 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alessio Bianchetti — Senior Software Engineer</title>
 <meta name="description" content="Alessio Bianchetti, senior software engineer. TypeScript and Dart, from product idea to production code.">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)" data-scheme="light">
+<meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)" data-scheme="dark">
 <script>
 document.documentElement.classList.add('js');
-try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (_) {}
+/* a picked theme also decides which theme-color the browser bar uses */
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => { m.media = m.dataset.scheme === t ? 'all' : 'not all'; });
+}
+try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'dark') applyTheme(t); } catch (_) {}
 </script>
 
+<link rel="canonical" href="https://abianche.github.io/">
 <meta property="og:url" content="https://abianche.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Alessio Bianchetti — Senior Software Engineer">
@@ -26,9 +32,9 @@ try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'da
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&display=swap">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -112,6 +118,6 @@ try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'da
   <span data-i18n="footer.tag">Hand-built. No frameworks.</span>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
