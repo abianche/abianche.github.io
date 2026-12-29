@@ -112,6 +112,6 @@ try { const t = localStorage.getItem('ab.theme'); if (t === 'light' || t === 'da
   <span data-i18n="footer.tag">Hand-built. No frameworks.</span>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
