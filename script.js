@@ -66,7 +66,15 @@
   }
 
   document.querySelectorAll('[data-lang-switch] [data-lang]').forEach((b) =>
-    b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+    b.addEventListener('click', () => {
+      setLang(b.dataset.lang, true);
+      /* ?lang= wins on load, so keep it in step with the choice */
+      const url = new URL(location.href);
+      if (url.searchParams.has('lang')) {
+        url.searchParams.set('lang', lang);
+        history.replaceState(history.state, '', url);
+      }
+    }));
   setLang(detectLang(), false);
 
   const $ = (s) => document.querySelector(s);
